@@ -764,32 +764,32 @@ os = "windows"
 [[CUDA_Compiler]]
 arch = "x86_64"
 cuda = "13.5"
-git-tree-sha1 = "58e5aa0b3c54a9c6ab718bb9f1df9884d403860a"
+git-tree-sha1 = "37f277a9b39562ffc89567f8e84e49d108611b02"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUDA_Compiler.download]]
-    sha256 = "2620aaba448a8eeada0131931d1fba70bf64a4605345e4c8ddd848326dc541d3"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_Compiler_jll.jl/releases/download/CUDA_Compiler-v0.6.8+0/CUDA_Compiler.v0.6.8.x86_64-linux-gnu-cuda+13.5.tar.gz"
+    sha256 = "2dd999abfa275721a3b98f8f00d432f989cf8243dcc1ff741563a7c32c7e9e8b"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_Compiler_jll.jl/releases/download/CUDA_Compiler-v0.6.8+1/CUDA_Compiler.v0.6.8.x86_64-linux-gnu-cuda+13.5.tar.gz"
 [[CUDA_Compiler]]
 arch = "aarch64"
 cuda = "13.5"
-git-tree-sha1 = "2725ea2f1264c3973cab3f4f0ca9319417f5eaa1"
+git-tree-sha1 = "fbdb912627168cd190a72c2e2a9c12d374e26c9c"
 lazy = true
 libc = "glibc"
 os = "linux"
 
     [[CUDA_Compiler.download]]
-    sha256 = "333529264ab2117a41421687bd5a02535122112890092d412051f20af45c8109"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_Compiler_jll.jl/releases/download/CUDA_Compiler-v0.6.8+0/CUDA_Compiler.v0.6.8.aarch64-linux-gnu-cuda+13.5.tar.gz"
+    sha256 = "8108822e0ab21d64a7e8c36dec85e1a52678794024e791f53579abea048544d9"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_Compiler_jll.jl/releases/download/CUDA_Compiler-v0.6.8+1/CUDA_Compiler.v0.6.8.aarch64-linux-gnu-cuda+13.5.tar.gz"
 [[CUDA_Compiler]]
 arch = "x86_64"
 cuda = "13.5"
-git-tree-sha1 = "ace42d2f54b73d0325b046de5776838e591add53"
+git-tree-sha1 = "873081c6d7d9691840074e5abfaf942454bc8ceb"
 lazy = true
 os = "windows"
 
     [[CUDA_Compiler.download]]
-    sha256 = "f4676ddfea0c736401f4c6d25818448d5a350302259b0d8858c6ad1900b969de"
-    url = "https://github.com/JuliaBinaryWrappers/CUDA_Compiler_jll.jl/releases/download/CUDA_Compiler-v0.6.8+0/CUDA_Compiler.v0.6.8.x86_64-w64-mingw32-cuda+13.5.tar.gz"
+    sha256 = "da6aa81987c53b2db03a67d36a40bae47f2007e1a08dc4b64a8fd06e514a6aa7"
+    url = "https://github.com/JuliaBinaryWrappers/CUDA_Compiler_jll.jl/releases/download/CUDA_Compiler-v0.6.8+1/CUDA_Compiler.v0.6.8.x86_64-w64-mingw32-cuda+13.5.tar.gz"
